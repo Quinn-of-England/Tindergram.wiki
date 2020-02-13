@@ -12,4 +12,13 @@
 ### Subject: Assigning tasks for basic features
  - Assigning workload to be completed for sprint 2 for each team of 2 people per Issue 
  - Checking that all members are up to speed on Kotlin
- - Discussed deliverables for sprint 2 and timeline for implementation.
+ - Discussed deliverable for sprint 2 and timeline for implementation.
+
+## 13th of February, 2020:
+### Duration: 1 hour
+### Subject: Discussed sprint 2 and completion of tasks
+ -Discussed what has been completed since last meeting
+ -Demoed features that are working thus far (Ability to post a picture locally, and ability to login using a default user)
+ -Assigned additions to core features (follow feature)
+ -Discussed and created basic layout of the program architecture (our view of what we are going to make to catch everyone up to speed) 
+ 
