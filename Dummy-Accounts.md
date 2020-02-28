@@ -4,4 +4,4 @@
 * test123 - Password: test123
 * JPTrudeau - Password: liberal123
 * SHarper - Password: conservative
-* testUserPref - Password: testUserPref
+* testUserPrefs - Password: testUserPrefs
