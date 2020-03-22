@@ -7,3 +7,13 @@ Each user has a isFollowedBy column, it contains the ids of the users that must 
 Provide the id of a user to get its notifications. It returns a string enumerating what followed users have posted new contents. Upon successful consultation of the followedPostedPicture column, it is reset to none. \
 *SQL implementation:*\
 Whenever a user X posts new content, all ids in the isFollowedBy column of X will have their followedPostedPicture column updated to contain X. 
+
+# Getting a single image (mostly for testing) (GET[id] -> get-image.php)
+Provide the id of an image to get it. It returns a image/jpeg header along with the blob so that the data can be interpreted as an image.
+*SQL implementation:*\
+The image corresponding to the id sent is fetched.
+
+# Notification System (GET[id] -> getBatchImages.php)
+Provide the id of a user to get up to five pictures coming posted by followed users. It returns a json object containing, in its first five indices, an image object that has all the useful data related to the image and the image itself encoded in base64. TODO: Provide the ids of the pictures that were already seen, choose pictures from other users once all the pictures from the followed users have been seen. \
+*SQL implementation:*\
+A list of users that have the given userId in their isFollowedBy column is selected. The pictures posted by this list of users are selected.
