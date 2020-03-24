@@ -54,8 +54,12 @@ Three buttons, change username, email and password. On click of each button, sta
 ## SharedPrefManager
 Uses a singleton pattern, and it launched from the start of `HomeActivity` to ensure a global scope.
 ### Getters/Setters 
-`getUserEmail()``getUserID()``getUsername()``setUserEmail()``setUserID()``setUsername()`
+`getUserEmail()` `getUserID()` `getUsername()` `setUserEmail()` `setUserID()` `setUsername()`
 
 ## Request Handler
+Uses a singleton pattern to establish a global way of adding network request to a request queue. Taken from https://developer.android.com/training/volley/requestqueue
+### UpdateNotifications()
+### SaveImageToServer(imageData)
+Makes a POST request to upload-image.php and stores the image into the sql database. Follows multiform data encoding scheme documented https://tools.ietf.org/html/rfc2388 . Sends the imageData as Base64 encoded string in the body.
 ## Constants
-
+Defines a set of constants to be used through the entire program.
