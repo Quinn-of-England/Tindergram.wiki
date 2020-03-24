@@ -8,6 +8,7 @@ Called by the android main looper which runs on the main thread
 
 ### followUser()
 Makes a POST string request to follow.php. Passes current user and followed user as POST data. 
+
 ## Login Activity
 ### onCreate()
 ### onBackPressed()
@@ -16,16 +17,25 @@ Set the activity to LoginActivity, changing nothing
 Checks if user is logged in from SPM. If so, skip login and start HomeActivity.
 If register button is clicked, start RegisterActivity  
 Uses findViewById() to get username and password. 
+
 ## Register Activity()
 ## onCreate()
+If user wants to go back to login page, they can press the back to login page by pressing the 'back to page' button and starting LoginActivity()
 ## registerUser()
+Use findViewById to get name, email, password. Make a POST StringRequest to register.php, passing name,email and password as POST params. On sucess, set userID, username and email in SPM. Then start HomeActivity
 
 ## Image Activity
+This activity extends HomeActivity, as we want to preserve the layout. We can't use a static xml since xml was added during runtime in HomeActivity
 ### onCreate() 
+use CheckSelfPermission() to check if we have permission for external storage (gallery). If permissions are already granted, we can skip this and call PickImageFromGallery(). Otherwise, a menu pops up and lets user select permission.
 ### pickImageFromGallery()
+Create an Intent which opens the gallery.
 ### CreateImageDataFromURI()
+Transform the image uri into the byte array
 ### onActivityResult()
+Check if the activity was a sucess, and call CreateImageDataFromUri(). Create a request to save the image to the server on upload-image.php
 ### onRequestPermissionsResult()
+called by the main thread when the user selects a permission from CheckSelfPermission()
 
 ## Settings Activity()
 ## onCreate()
