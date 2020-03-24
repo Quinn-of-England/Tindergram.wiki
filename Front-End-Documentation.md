@@ -1,13 +1,14 @@
 # Activities
 ## Main Activity
 #### OnCreate()
-Called by the android main looper which runs on the main thread
+Called by the android main looper which runs on the main thread. Checks if the user is actually logged in, if not starts LoginActivity()
 #### OnCreateOptionsMenu()
 
 #### onOptionsItemSelected()
-
+If the camera icon is picked, starts 'ImageActivity()' to select an image to post from gallery. If settings icon is picked, starts SettingsActivity(). If logout activity is pressed, starts LoginActivity()
 #### followUser()
 Makes a POST string request to follow.php. Passes current user and followed user as POST data. 
+
 
 ## Login Activity
 #### onCreate()
@@ -39,10 +40,12 @@ called by the main thread when the user selects a permission from CheckSelfPermi
 
 ## Settings Activity()
 #### onCreate()
+call setContentView() to change the layout
 #### onCreateOptionsMenu()
 #### onOptionsItemSelected()
 
 ## Change Activities
+Three buttons, change username, email and password. On click of each button, start the respective activity
 #### ChangeEmailActivity
 #### ChangePasswordActivity
 #### ChangeUsernameActivity
