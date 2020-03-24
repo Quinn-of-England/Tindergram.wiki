@@ -5,7 +5,7 @@ Called by the android main looper which runs on the main thread. Checks if the u
 #### OnCreateOptionsMenu()
 
 #### onOptionsItemSelected()
-If the camera icon is picked, starts 'ImageActivity()' to select an image to post from gallery. If settings icon is picked, starts SettingsActivity(). If logout activity is pressed, starts LoginActivity()
+If the camera icon is picked, starts `ImageActivity()` to select an image to post from gallery. If settings icon is picked, starts SettingsActivity(). If logout activity is pressed, starts LoginActivity()
 #### followUser()
 Makes a POST string request to follow.php. Passes current user and followed user as POST data. 
 
