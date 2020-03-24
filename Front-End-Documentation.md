@@ -53,13 +53,8 @@ Three buttons, change username, email and password. On click of each button, sta
 # Utility Classes 
 ## SharedPrefManager
 Uses a singleton pattern, and it launched from the start of `HomeActivity` to ensure a global scope.
-### Getters/Setters
-#### getUserEmail()
-#### getUserID()
-#### getUsername()
-#### setUserEmail()
-#### setUserID()
-#### setUsername()
+### Getters/Setters 
+`getUserEmail()``getUserID()``getUsername()``setUserEmail()``setUserID()``setUsername()`
 
 ## Request Handler
 ## Constants
