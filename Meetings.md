@@ -36,4 +36,20 @@
 - Discussed work left to do to achieve all tasks for fulfilling sprint 3 objectives.
 - Worked together on getting as much progress done as possible
 
- 
+## 18th of March 2020:
+### Duration: 45 minutes
+### Subject: Discussed how to integrate some of the back end features on the front end. 
+- Went over plans on integration swiping using the current image process, where they are stored on server
+- Discussed ideas of a background thread to handle certain actions such as notifications
+
+# 23rd of March 2020:
+### Duration: 1 hour
+### Subject: Went over the work in integration all the back end into the front end. 
+- Discussed how to document the front end for plans on transitioning to a better MVC diagram
+- Assign tasks of creating a background process for notifications, a front end for user comments, and a user menu for uploading pictures where the user can comment.
+
+# 25th of Match 2020:
+### Duration : 45 minutes
+### Subject: Discussion on finishing core tasks.
+- Went some back end tasks such as image filtering based off of viewed images, implementing likes and adding functionality to the currently viewed images.
+- Assigned tasks of implementation the back end tasks, proper android push notifications and how to communicate to the front end comments.
