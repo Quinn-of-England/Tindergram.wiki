@@ -46,10 +46,17 @@ call `setContentView()` to change the layout
 
 ## Change Activities
 Three buttons, change username, email and password. On click of each button, start the respective activity
-#### ChangeEmailActivity
-#### ChangePasswordActivity
-#### ChangeUsernameActivity
-
+### ChangeEmailActivity
+#### onCreate()
+Sets a boolean `canChange`. Uses `isEmailValid()` `isEmpty()`, and if they don't set 'canChange' to false, a call to `changeEmail()` in `RequestHandler` is made. A listener is applied on the cancel button which will call the android `finish()` function, to go back to the previous activity.
+#### isEmailValid()
+Makes call to android `android.util.Patterns.EMAIL_ADDRESS.matcher()` to verify the validity of the email.
+### ChangePasswordActivity
+#### onCreate()
+#### changePassword()
+### ChangeUsernameActivity
+#### onCreate
+#### changeUser
 # Utility Classes 
 ## SharedPrefManager
 Uses a singleton pattern, and it launched from the start of `HomeActivity` to ensure a global scope.
@@ -57,9 +64,15 @@ Uses a singleton pattern, and it launched from the start of `HomeActivity` to en
 `getUserEmail()` `getUserID()` `getUsername()` `setUserEmail()` `setUserID()` `setUsername()`
 
 ## Request Handler
-Uses a singleton pattern to establish a global way of adding network request to a request queue. Taken from https://developer.android.com/training/volley/requestqueue
-### UpdateNotifications()
-### SaveImageToServer(imageData)
+Uses a singleton pattern to establish a global way of adding network request to a request queue. Taken from https://developer.android.com/training/volley/requestqueue. Note that the request handlers tend to make calls to the `SharedPrefManager` which requires a current activity content, however since we are in the context of a request handler, we will pass the required context via a function argument.
+#### UpdateNotifications()
+#### SaveImageToServer(imageData)
+#### updateImageList()
+#### followUser()
+#### changeEmail()
+#### changePassword()
+#### changeUser()
 Makes a POST request to upload-image.php and stores the image into the sql database. Follows multiform data encoding scheme documented https://tools.ietf.org/html/rfc2388 . Sends the imageData as Base64 encoded string in the body.
 ## Constants
 Defines a set of constants to be used through the entire program.
+## SharedPrefManager
