@@ -18,3 +18,8 @@ The image corresponding to the id sent is fetched.
 Provide the id of a user to get up to five pictures coming posted by followed users. It returns a json object containing, in its first five indices, an image object that has all the useful data related to the image and the image itself encoded in base64. Providing the ids of the pictures that were already seen will cause it to omit the pictures that correspond to those ids in the response. TODO: Choose pictures from other users once all the pictures from the followed users have been seen. \
 *SQL implementation:*\
 A list of users that have the given userId in their isFollowedBy column is selected. The pictures posted by this list of users are selected.
+
+# Like an image (POST[userId, imageId] -> like.php)
+Provide the id of a user and the image that is being liked. A user can only like the same picture once. The updated like counter of the picture is returned.\
+*SQL implementation:*\
+The hasLiked column of the user is checked to see if they've liked the picture before. The likes counter of the picture is incremented.
