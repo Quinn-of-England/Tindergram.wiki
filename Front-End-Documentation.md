@@ -53,13 +53,15 @@ Sets a boolean `canChange`. Uses `isEmailValid()` `isEmpty()`, and if they don't
 Makes call to android `android.util.Patterns.EMAIL_ADDRESS.matcher()` to verify the validity of the email.
 ### ChangePasswordActivity
 #### onCreate()
-#### changePassword()
+Sets a flag canChange. Is the password is non-empty, greater than 6 characters, and it matches the password re-enter field, the flag is set is kept as true and a call to 'changePassword() in `RequestHandler` is made.
+
 ### ChangeUsernameActivity
 #### onCreate
-#### changeUser
+Sets a flag canChange. If the username is non-empty, and greater than 4 characters, the flag is kept as true and a call to `changeUser()` in `RequestHandler` is made.
+
 # Utility Classes 
 ## SharedPrefManager
-Uses a singleton pattern, and it launched from the start of `HomeActivity` to ensure a global scope.
+Uses a singleton pattern, and it launched from the start of `HomeActivity` to ensure a global scope. Any call to obtain the singleton instance will require to pass in the current application context.
 ### Getters/Setters 
 `getUserEmail()` `getUserID()` `getUsername()` `setUserEmail()` `setUserID()` `setUsername()`
 
@@ -75,4 +77,3 @@ Uses a singleton pattern to establish a global way of adding network request to 
 Makes a POST request to upload-image.php and stores the image into the sql database. Follows multiform data encoding scheme documented https://tools.ietf.org/html/rfc2388 . Sends the imageData as Base64 encoded string in the body.
 ## Constants
 Defines a set of constants to be used through the entire program.
-## SharedPrefManager
