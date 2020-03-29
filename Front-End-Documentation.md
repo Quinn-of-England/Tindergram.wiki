@@ -1,29 +1,30 @@
 # Activities
 ## Main Activity
-#### OnCreate()
+#### onCreate()
 Called by the android main looper which runs on the main thread. Checks if the user is actually logged in, if not starts `LoginActivity()`
-#### OnCreateOptionsMenu()
-
+#### onCreateOptionsMenu()
+Creates the search bar in the top right, calls `followUser()` in `RequestHandler` when a user is to be followed
+#### updateImage()
+Makes a call to getImageContainer() in `SharedPrefManager`
+#### imageBackgroundProcess()
+Makes a call to `updateImageList()` in `RequestHandler`
+#### notificationBackgroundProcess()
+Makes a call to `updateNotifications()` in `RequestHandler`
 #### onOptionsItemSelected()
 If the camera icon is picked, starts `ImageActivity()` to select an image to post from gallery. If settings icon is picked, starts `SettingsActivity()`. If logout activity is pressed, starts `LoginActivity()`
-#### followUser()
-Makes a POST string request to follow.php. Passes current user and followed user as POST data. 
-
 
 ## Login Activity
 #### onCreate()
+Checks if user is logged in using `isUserLoggedIn` from `SharedPrefsManager`. If so, skip login and start `HomeActivity`.
+If the information is valid, call `loginUser` from `RequestHandler`. If register button is clicked, start `RegisterActivity`  
+
 #### onBackPressed()
 Start `LoginActivity`, in effect changing nothing
-#### loginUser()
-Checks if user is logged in from SPM. If so, skip login and start `HomeActivity`.
-If register button is clicked, start `RegisterActivity`  
-Uses `findViewById()` to get username and password. 
+
 
 ## Register Activity()
 #### onCreate()
-If user wants to go back to login page, they can press the back to login page by pressing the 'back to page' button and starting `LoginActivity()`
-#### registerUser()
-Use `findViewById()` to get name, email, password. Make a POST StringRequest to register.php, passing name,email and password as POST params. On success, set userID, username and email in SPM. Then start `HomeActivity`
+If user wants to go back to login page, they can press the back to login page by pressing the 'back to page' button and starting `LoginActivity()`. If the user has successfully registered, call 'RegisterUser()` from `RequestHandler`. Then start `HomeActivity`
 
 ## Image Activity
 This activity extends `HomeActivity`, as we want to preserve the layout. We can't use a static xml since xml was added during runtime in `HomeActivity`
@@ -40,10 +41,11 @@ called by the main thread when the user selects a permission from `CheckSelfPerm
 
 ## Settings Activity()
 #### onCreate()
-call `setContentView()` to change the layout
+Check `isUserLoggedIn()' from `SharedPrefManager`. If false, then start `LoginActivity`. Create 3 listeners for changing username, email and password. On click of any, start `ChangeUsernameActivity`, `ChangeEmailActivity` or `ChangePasswordActivity'
 #### onCreateOptionsMenu()
+Use android `MenuInflater.inflater()` to add the log out menu. 
 #### onOptionsItemSelected()
-
+Create a listener to handle the log out option. On click, start `LoginActivity`
 ## Change Activities
 Three buttons, change username, email and password. On click of each button, start the respective activity
 ### ChangeEmailActivity
@@ -56,7 +58,7 @@ Makes call to android `android.util.Patterns.EMAIL_ADDRESS.matcher()` to verify 
 Sets a flag canChange. Is the password is non-empty, greater than 6 characters, and it matches the password re-enter field, the flag is set is kept as true and a call to 'changePassword() in `RequestHandler` is made.
 
 ### ChangeUsernameActivity
-#### onCreate
+#### onCreate()
 Sets a flag canChange. If the username is non-empty, and greater than 4 characters, the flag is kept as true and a call to `changeUser()` in `RequestHandler` is made.
 
 # Utility Classes 
