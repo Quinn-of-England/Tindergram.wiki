@@ -1,4 +1,4 @@
-Tabs are used for indentation.\
+Spaces(4) are used for indentation.\
 File names, method names follow the camelCase format while class names follow the titlecase format.\
 Maximum line length: 120 chars.\
 Opening braces for classes, methods, loops and if statements go on the next line, and closing braces go on the next line after the body.\
