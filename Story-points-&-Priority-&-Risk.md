@@ -2,7 +2,7 @@
 * 1 - Small change, < 10 lines of code
 * 3 - > 75 lines of code, normally within a single class
 * 5 - > 100 lines of code
-* 7 - 
+* 7 - Working on multiple files/classes and how they interact, > 200 lines normally
 * 9 - Extensive work requiring modifications and additions to both the app and server backend code, 
 
 **Priority**
