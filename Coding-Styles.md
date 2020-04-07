@@ -1,5 +1,12 @@
 # Kotlin
 https://kotlinlang.org/docs/reference/coding-conventions.html
+Spaces(4) are used for indentation.\
+Class names use CamelCase notation.\
+Object names use CamelCase notation.\
+Variable names use CamelCase notation.\
+Constant names use uppercase underscore-separated names.\
+Function names use camelCase notation with lowercase first letter.\
+Test names use lower_case with underscores between words.\
 
 # Php 
 Spaces(4) are used for indentation.\
