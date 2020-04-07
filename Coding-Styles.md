@@ -10,6 +10,7 @@ Function names use camelCase notation with lowercase first letter.\
 Test names use lower_case with underscores between words.
 
 # Php 
+https://www.php-fig.org/psr/psr-2/ \
 Spaces(4) are used for indentation.\
 File names(except if the file only contains a class), method names follow the camelCase format while class names follow the titlecase format.\
 Maximum line length: 120 chars.\
