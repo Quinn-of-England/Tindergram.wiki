@@ -1,5 +1,5 @@
 # Kotlin
-https://kotlinlang.org/docs/reference/coding-conventions.html\
+https://kotlinlang.org/docs/reference/coding-conventions.html .\
 Spaces(4) are used for indentation.\
 Class names use CamelCase notation.\
 Object names use CamelCase notation.\
