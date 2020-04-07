@@ -1,6 +1,7 @@
 # Kotlin
 https://kotlinlang.org/docs/reference/coding-conventions.html \
 Spaces(4) are used for indentation.\
+Opening braces go on the new line.\
 Class names use CamelCase notation.\
 Object names use CamelCase notation.\
 Variable names use CamelCase notation.\
