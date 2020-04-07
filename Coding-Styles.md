@@ -1,3 +1,6 @@
+# Kotlin
+https://kotlinlang.org/docs/reference/coding-conventions.html
+
 # Php 
 Spaces(4) are used for indentation.\
 File names(except if the file only contains a class), method names follow the camelCase format while class names follow the titlecase format.\
