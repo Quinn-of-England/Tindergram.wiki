@@ -1,6 +1,6 @@
 **Story Points**
 * 1 - Small change, < 10 lines of code
-* 3 - 
+* 3 - > 75 lines of code, normally within a single class
 * 5 - > 100 lines of code
 * 7 - 
 * 9 - Extensive work requiring modifications and additions to both the app and server backend code, 
