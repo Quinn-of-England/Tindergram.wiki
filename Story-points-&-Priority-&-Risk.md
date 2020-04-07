@@ -8,8 +8,8 @@
 **Priority**
 * The higher the priority the more urgent the task
 * _Low P_ is lowest priority (does not impact other tasks)
-* _Medium P_ is medium priority (may impede other tasks)
-* _High P_ is highest priority (required for other task to progress)
+* _Medium P_ is medium priority (may impede progress of other tasks if not completed)
+* _High P_ is highest priority (will impede progress of other tasks if not completed)
 
 **Risk Assessment**
 * Risk evaluates the possible damage that a certain task or action could cause to the system
