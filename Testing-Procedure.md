@@ -17,5 +17,8 @@ X is able to like a picture, X tries to like a picture twice.
 ## Test 8
 Simulate that one of the other users posts a new picture with the help of php. X is able to get notified.
 
+## Test 9
+Account X posts a comment.
+
 ## Clean up
 Delete the dummy account X.
