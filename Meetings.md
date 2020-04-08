@@ -48,8 +48,14 @@
 - Discussed how to document the front end for plans on transitioning to a better MVC diagram
 - Assign tasks of creating a background process for notifications, a front end for user comments, and a user menu for uploading pictures where the user can comment.
 
-## 25th of Match 2020:
+## 25th of March 2020:
 ### Duration : 45 minutes
 ### Subject: Discussion on finishing core tasks.
 - Went some back end tasks such as image filtering based off of viewed images, implementing likes and adding functionality to the currently viewed images.
 - Assigned tasks of implementation the back end tasks, proper android push notifications and how to communicate to the front end comments.
+
+## 30th of March 2020:
+### Duration : 1 hour
+### Subject: Discussion on bugs and final touch-up to tasks
+- Went over the tasks accomplished in the last meeting and problems that arose 
+- Discussed documentation needed for Sprint 4 and the work needed to be done on the powerpoint
