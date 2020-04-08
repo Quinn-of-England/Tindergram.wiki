@@ -20,5 +20,9 @@ Simulate that one of the other users posts a new picture with the help of php. X
 ## Test 9
 Account X posts a comment.
 
+## Test 10 (indirectly done by other tests)
+User X can use the swiping actions to access all major features.
+
+
 ## Clean up
 Delete the dummy account X.
