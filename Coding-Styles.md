@@ -6,7 +6,6 @@ Object names use CamelCase notation.\
 Variable names use CamelCase notation.\
 Constant names use uppercase underscore-separated names.\
 Function names use camelCase notation with lowercase first letter.\
-Test names use lower_case with underscores between words.
 
 # Php 
 https://www.php-fig.org/psr/psr-2/ \
