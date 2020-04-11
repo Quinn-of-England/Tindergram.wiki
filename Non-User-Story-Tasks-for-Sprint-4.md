@@ -1,11 +1,3 @@
-## [Sprint 3](https://github.com/Quinn-of-England/SOEN341/milestone/3?closed=1)
-
-* Task #28: Database: A user can login into the app, 9 points, Status: Done
-* Task #29: Database: Registration, 9 points Status: Done
-* Task #39: Add Ability for User to Change their Username, Password and Email in the App, 7 points, Status: Done
-* Task #42: Improve Settings UI for Changing Username, Email or Password, 3 points, Status: Done
-* Task #45: Add Travis CI and get it working, 3 points, Status: Done
-
 ## [Sprint 4](https://github.com/Quinn-of-England/SOEN341/milestone/4?closed=1)
 
 * Task #26: Add Buttons to Home page to access all main features, 5 points, Status: Done
