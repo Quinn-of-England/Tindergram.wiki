@@ -1,1 +1,1 @@
-Put the diagram here
+<img src="Class Diagram (UML).png" width="300">
