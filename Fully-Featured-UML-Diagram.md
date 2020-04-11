@@ -1,1 +1,1 @@
-<img src="Class Diagram (UML).png" width="300">
+![](Class Diagram (UML).png)
