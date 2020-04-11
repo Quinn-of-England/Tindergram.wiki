@@ -1,2 +1,1 @@
-[PDF of UML Diagram](https://github.com/Quinn-of-England/SOEN341/blob/master/Tindergram%20MVC%20Diagram.pdf)
 ![UML Diagram](https://github.com/Quinn-of-England/SOEN341/blob/master/ClassDiagram.png?raw=true)
