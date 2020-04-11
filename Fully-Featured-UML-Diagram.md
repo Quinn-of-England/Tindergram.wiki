@@ -1,1 +1,1 @@
-![](ClassDiagram.png)
+![Link to Diagram](ClassDiagram.png)
