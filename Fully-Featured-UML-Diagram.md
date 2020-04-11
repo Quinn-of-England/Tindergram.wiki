@@ -1,1 +1,1 @@
-<img src="ClassDiagram.png" width="500">
+![](ClassDiagram.png)
