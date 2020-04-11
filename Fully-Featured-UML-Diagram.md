@@ -1,1 +1,1 @@
-[Link to Diagram](ClassDiagram.png)
+![UML Diagram](https://github.com/Quinn-of-England/SOEN341/blob/master/ClassDiagram.png?raw=true)
