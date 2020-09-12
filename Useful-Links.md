@@ -14,5 +14,5 @@ https://www.youtube.com/watch?v=IdSnEgFtjgM
 **Passing Data Between Activities**  
 https://www.youtube.com/watch?v=2W41M9fWf6I
 
-*Uploading files to php backend (could useful)*  
+**Uploading files to php backend (could useful)**  
 https://www.youtube.com/watch?v=HIL40JOTwW4
